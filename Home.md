@@ -14,23 +14,23 @@ Now, beginning Amy: B_a -= 1 = 9 and ending Amy E_a -= 1 = 9. If we always choos
 - This way, not only will the message seem more authentic and believable but the limitations will always be known based on the size of the beginning and ending message sets for that particular person. 
 
 Example: 
-All message ratings = 10
-beginnings: {Hey, Whats up $name, Hello $name} 
-endings: { how are you doing?, I miss you., I have been thinking about you.}
-beginnings[0-2].rating = 10
+`All message ratings = 10`
+`beginnings: {Hey, Whats up $name, Hello $name} `
+`endings: { how are you doing?, I miss you., I have been thinking about you.}`
+`beginnings[0-2].rating = 10`
 
-jointRating = beginnings[0]*endings[0] = 100
-message = Hey how are you doing?
-beginning[0].rating -= 1 
-ending[0].rating -= 1 
-jointRating = beginnings[0]*endings[0] = 81
+`jointRating = beginnings[0]*endings[0] = 100`
+`message = Hey how are you doing?`
+`beginning[0].rating -= 1 `
+`ending[0].rating -= 1 `
+`jointRating = beginnings[0]*endings[0] = 81`
 
-the next message to that person could be 
-jointRating = beginnings[0]*endings[1] = 90
-message = Hey I miss you.
+`the next message to that person could be `
+`jointRating = beginnings[0]*endings[1] = 90`
+`message = Hey I miss you.`
 
-As long as the rating is <= rating_max = 100 and >= rating_lowest
-When all beginnings and endings have hit 0, then we have gone through all permutations many times. 
+`As long as the rating is <= rating_max = 100 and >= rating_lowest`
+`When all beginnings and endings have hit 0, then we have gone through all permutations many times. `
 
 In truth, the base rating only need be beginnings.length * endings.length as that is the maximum number of combinations that can be made with X number of beginnings and Y number of endings for that person. 
 
