@@ -1,7 +1,7 @@
 The Three fundamental rules of texting: 
-1. Wait at least 5 minutes before responding to a text message.
-2. Never text two days in a row unless conversation has been initialized by target.
-3. Initialize text every other day at randomized time unless doing so break either of the previous rules. 
+ 1. Wait at least 5 minutes before responding to a text message.
+ 2. Never text two days in a row unless conversation has been initialized by target.
+ 3. Initialize text every other day at randomized time unless doing so break either of the previous rules. 
 
 # Future Plans 
 
