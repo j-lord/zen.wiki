@@ -23,7 +23,6 @@ Now, beginning Amy: B_a -= 1 = 9 and ending Amy E_a -= 1 = 9. If we always choos
 * beginning[0].rating -= 1
 * ending[0].rating -= 1
 * jointRating = beginnings[0]*endings[0] = 81
-
 * the next message to that person could be jointRating = beginnings[0]*endings[1] = 90
 * message = Hey I miss you.
 
