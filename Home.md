@@ -13,7 +13,7 @@ Now, beginning Amy: B_a -= 1 = 9 and ending Amy E_a -= 1 = 9. If we always choos
 
 - This way, not only will the message seem more authentic and believable but the limitations will always be known based on the size of the beginning and ending message sets for that particular person. 
 
-# Example: 
+## Example: 
 All message ratings = 10
 beginnings: {Hey, Whats up $name, Hello $name}
 endings: { how are you doing?, I miss you., I have been thinking about you.}
